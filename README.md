@@ -45,7 +45,7 @@
 
 ### フェーズ1：基本データ構造・配列・HashMap・Stack・LinkedList
 
-- [ ] 217. Contains Duplicate（配列・Set / 基礎追加）
+- [x] 217. Contains Duplicate（配列・Set / 基礎追加）
 - [ ] 242. Valid Anagram（HashMap・文字頻度 / Arai60関連）
 - [ ] 49. Group Anagrams（HashMap / Arai60）
 - [ ] 387. First Unique Character in a String（HashMap / Arai60）
