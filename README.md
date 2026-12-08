@@ -43,17 +43,20 @@
 
 ## 解く問題
 
+※ LeetCode Premium の問題は無料の代替問題に差し替えています。
+
 ### フェーズ1：基本データ構造・配列・HashMap・Stack・LinkedList
 
+- [x] 1. Two Sum（配列・HashMap / Arai60）
 - [x] 217. Contains Duplicate（配列・Set / 基礎追加）
 - [ ] 242. Valid Anagram（HashMap・文字頻度 / Arai60関連）
 - [ ] 49. Group Anagrams（HashMap / Arai60）
 - [ ] 387. First Unique Character in a String（HashMap / Arai60）
 - [ ] 349. Intersection of Two Arrays（HashMap・Set / Arai60）
 - [ ] 929. Unique Email Addresses（文字列・Set / Arai60）
-- [ ] 560. Subarray Sum Equals K（累積和＋HashMap / Arai60）
 - [ ] 283. Move Zeroes（配列・2ポインタ / Arai60）
 - [ ] 88. Merge Sorted Array（配列・2ポインタ / 基礎追加）
+- [ ] 560. Subarray Sum Equals K（累積和＋HashMap / Arai60）
 - [ ] 20. Valid Parentheses（Stack / Arai60）
 - [ ] 155. Min Stack（Stack / 基礎追加）
 - [ ] 206. Reverse Linked List（LinkedList / Arai60）
@@ -64,7 +67,7 @@
 - [ ] 82. Remove Duplicates from Sorted List II（LinkedList / Arai60）
 - [ ] 2. Add Two Numbers（LinkedList / Arai60）
 
-### フェーズ2：二分探索・スライディングウィンドウ・再帰
+### フェーズ2：二分探索・スライディングウィンドウ・再帰・Heap
 
 - [ ] 704. Binary Search（Binary Search / 基礎追加）
 - [ ] 35. Search Insert Position（Binary Search / Arai60）
@@ -75,7 +78,9 @@
 - [ ] 209. Minimum Size Subarray Sum（Sliding Window / Arai60）
 - [ ] 50. Pow(x, n)（Recursion / Arai60）
 - [ ] 779. K-th Symbol in Grammar（Recursion / Arai60）
-- [ ] 450. Delete Node in a BST（Recursion・BST / Arai60）
+- [ ] 703. Kth Largest Element in a Stream（Heap / Arai60）
+- [ ] 347. Top K Frequent Elements（Heap / Arai60）
+- [ ] 373. Find K Pairs with Smallest Sums（Heap / Arai60）
 
 ### フェーズ3：木構造（Tree / BT / BST）とグラフ（BFS / DFS）
 
@@ -88,13 +93,14 @@
 - [ ] 102. Binary Tree Level Order Traversal（Tree・BFS / Arai60）
 - [ ] 103. Binary Tree Zigzag Level Order Traversal（Tree・BFS / Arai60）
 - [ ] 98. Validate Binary Search Tree（BST / Arai60）
+- [ ] 450. Delete Node in a BST（Recursion・BST / Arai60）
 - [ ] 105. Construct Binary Tree from Preorder and Inorder Traversal（Tree / Arai60）
 - [ ] 200. Number of Islands（Graph・BFS/DFS / Arai60）
 - [ ] 695. Max Area of Island（Graph・BFS/DFS / Arai60）
-- [ ] 323. Number of Connected Components in an Undirected Graph（Graph / Arai60）※Premium
+- [ ] 547. Number of Provinces（Graph・DFS/Union-Find / 323の代替）
 - [ ] 127. Word Ladder（Graph・BFS / Arai60）
 
-### フェーズ4：DP・バックトラッキング・Heap・応用
+### フェーズ4：DP・バックトラッキング・Interval・応用
 
 - [ ] 70. Climbing Stairs（DP入門 / 基礎追加）
 - [ ] 198. House Robber（DP / Arai60）
@@ -107,16 +113,12 @@
 - [ ] 300. Longest Increasing Subsequence（DP / Arai60）
 - [ ] 139. Word Break（DP / Arai60）
 - [ ] 322. Coin Change（DP / Arai60）
-- [ ] 276. Paint Fence（DP / Arai60）※Premium
 - [ ] 46. Permutations（Backtracking / Arai60）
 - [ ] 78. Subsets（Backtracking / Arai60）
 - [ ] 39. Combination Sum（Backtracking / Arai60）
 - [ ] 22. Generate Parentheses（Backtracking / Arai60）
-- [ ] 703. Kth Largest Element in a Stream（Heap / Arai60）
-- [ ] 347. Top K Frequent Elements（Heap / Arai60）
-- [ ] 373. Find K Pairs with Smallest Sums（Heap / Arai60）
-- [ ] 252. Meeting Rooms（Interval / Arai60）※Premium
-- [ ] 253. Meeting Rooms II（Interval / Arai60）※Premium
+- [ ] 56. Merge Intervals（Interval / 252の代替）
+- [ ] 435. Non-overlapping Intervals（Interval / 253の代替）
 - [ ] 392. Is Subsequence（文字列・2ポインタ / Arai60）
 - [ ] 31. Next Permutation（配列・実装 / Arai60）
 - [ ] 8. String to Integer (atoi)（文字列・境界条件 / Arai60）
